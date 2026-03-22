@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rp Up - Top Up Aman & Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="head-notif" class="notif-warning">
+        ⚠️ AKSES DITOLAK! Aktifkan "Situs Desktop" pada browser Anda untuk melanjutkan.
+    </div>
+
+    <section id="starting-page" class="view active">
+        <div class="intro-container">
+            <img src="assets/logo.png" alt="Logo" class="logo">
+            <h1 class="glow-text">Rp Up</h1>
+            <p class="sub-header">Top Up Aman, Cepat, & Terpercaya</p>
+            
+            <p class="desktop-warning">Gunakan Mode Desktop untuk mengakses Situs ini yaa</p>
+            
+            <button id="btn-enter" class="btn-start">Klik untuk Masuk</button>
+        </div>
+    </section>
+
+    <section id="main-menu" class="view hidden" style="display: none;">
+        <header class="taskbar">
+            <div class="menu-trigger" id="menu-toggle">
+                <span></span><span></span><span></span>
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="bingung? ketik disini">
+            </div>
+            <div style="width: 30px;"></div> 
+        </header>
+
+        <aside class="sidebar" id="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#">Profile</a></li>
+                    <li class="has-sub">
+                        <span id="gaming-toggle" style="padding: 15px 25px; display: block; cursor: pointer;">Top Up Gaming</span>
+                        <ul class="sub-menu" id="gaming-submenu">
+                            <li>Mobile Legend</li>
+                            <li>Free Fire</li>
+                            <li>Pubg Mobile</li>
+                            <li>Valorant</li>
+                        </ul>
+                        <small id="see-more">see more</small>
+                    </li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="overlay" id="overlay"></div>
+
+        <main class="content-grid">
+            <div class="game-card" data-name="mobile legend">
+                <img src="assets/mlbb.png" alt="ML">
+                <span>Mobile Legend</span>
+            </div>
+            <div class="game-card" data-name="free fire">
+                <img src="assets/ff.png" alt="FF">
+                <span>Free Fire</span>
+            </div>
+            <div class="game-card" data-name="pubg mobile">
+                <img src="assets/pubg.webp" alt="PUBG">
+                <span>Pubg Mobile</span>
+            </div>
+            <div class="game-card" data-name="valorant">
+                <img src="assets/valo.png" alt="Valorant">
+                <span>Valorant Mobile</span>
+            </div>
+        </main>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
